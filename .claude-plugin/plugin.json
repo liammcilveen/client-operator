@@ -1,0 +1,9 @@
+{
+  "name": "operator",
+  "description": "AI Growth OS operator skills — daily, weekly, and situational workflows for Cowork. Skills run end-to-end without terminal access and produce markdown artefacts. Delivered and supported by Deftly Growth. [v1.0.0]",
+  "version": "1.0.0",
+  "author": {
+    "name": "Deftly Growth",
+    "url": "https://deftlygrowth.com"
+  }
+}
